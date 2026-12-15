@@ -34,7 +34,7 @@
 
 | Proyecto | Descripción |
 |---|---|
-| [courseMatch](https://github.com/Gandy-Zinanyuca/courseMatch) | _(escribe aquí 1 línea: qué hace y para quién)_ |
+| [courseMatch](https://github.com/Gandy-Zinanyuca/courseMatch) | Te permite hacer "match" de acuerdo a intereses con compañeros que lleven los mismo cursos que tú para estudiar |
 | [olas-de-calor-y-delincuencia-analisis](https://github.com/Gandy-Zinanyuca/olas-de-calor-y-delincuencia-analisis) | Análisis de la relación entre olas de calor y delincuencia |
 | [ML-to-predict-Levels-of-Anemia](https://github.com/Gandy-Zinanyuca/ML-to-predict-Levels-of-Anemia) | Modelo de machine learning para predecir niveles de anemia |
 | [SMILES-2026-Hallucination-Detection-Improvements](https://github.com/Gandy-Zinanyuca/SMILES-2026-Hallucination-Detection-Improvements) | Mejoras para detección de alucinaciones en modelos de lenguaje |
